@@ -1,0 +1,12 @@
+{
+  "name": "wrf-run",
+  "version": "0.1.0",
+  "description": "Claude Code Skill: Submit WRF simulations with natural language. Supports local and remote execution.",
+  "keywords": ["wrf", "weather", "simulation", "claude-code", "skill", "wps", "numerical-weather-prediction"],
+  "author": "cainiaoxiaotao",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cainiaoxiaotao/wrf-run"
+  }
+}

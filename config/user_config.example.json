@@ -1,0 +1,20 @@
+{
+  "mode": "remote",
+  "ssh_alias": "wrf-server",
+  "host": "10.130.2.13",
+  "user": "username",
+  "port": 22,
+  "mpi_ranks": 4,
+  "wrf_timeout_seconds": 86400,
+  "paths": {
+    "wrf_dir": "/home/username/Build_WRF/WRF",
+    "wrf_run_dir": "/home/username/Build_WRF/WRF/test/em_real",
+    "wps_dir": "/home/username/Build_WRF/WPS",
+    "era5_dir": "/home/username/Build_WRF/data/ERA5",
+    "geog_data_path": "/home/username/Build_WRF/WPS_GEOG/geog",
+    "netcdf_lib": "/home/username/Build_WRF/LIBRARIES/netcdf/lib",
+    "mpich_bin": "/home/username/Build_WRF/LIBRARIES/mpich/bin",
+    "hdf5_lib": "/home/username/Build_WRF/LIBRARIES/lib",
+    "camtr_source": "/home/username/Build_WRF/WRF/run/CAMtr_volume_mixing_ratio.SSP245"
+  }
+}

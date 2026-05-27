@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# User config (contains server paths/passwords)
+config/user_config.json
+
+# IDE
+.vscode/
+.idea/
